@@ -1,0 +1,11 @@
+body {
+    scroll-behavior: smooth;
+}
+
+#grid-livros div {
+    transition: transform 0.3s ease;
+}
+
+#grid-livros div:hover {
+    transform: translateY(-10px);
+}
